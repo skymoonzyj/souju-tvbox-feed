@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.githubusercontent.com/skymoonzyj/souju-tvbox-feed/main/souju-8248979eea3b.jar",
+  "spider": "https://skymoonzyj.github.io/souju-tvbox-feed/souju-8248979eea3b.jar",
   "sites": [
     {
       "key": "souju",
